@@ -10,190 +10,205 @@
 
 <img width="1480" height="826" alt="AIA Construction Estimating and Job Cost Tracking Excel Template Dashboard Preview" src="https://github.com/user-attachments/assets/4e138b9f-9b00-4dd4-8691-64e0fd76eae9" />
 
-**Stop guessing on lump-sum quotes—or winning a job only to watch your profit disappear once construction starts.**
+**Pricing a construction job looks like a single number—until hidden labor burden, markup math, and site variances quietly erase your profit.**
 
-**AIA Construction Estimating & Job Cost Tracking Excel Workbook** is a ready-to-use, **8-tab offline Excel system** built for small general contractors, subcontractors, remodelers, and first-time estimators who want to price jobs with commercial-grade accuracy—without paying **\$500/month** for bloated construction software. Paste in your quantities, automatically generate a clean **AIA / CSI MasterFormat bid & Schedule of Values (SOV)**, and flip that exact winning bid into your live **Estimate-vs-Actual job cost tracker** on Day 1—with **zero VBA macros** and **zero manual formula dragging**.
+**AIA Construction Estimating & Job Cost Tracking Excel Workbook** translates commercial-grade estimating methodology into a ready-to-use, **8-tab offline Excel system** (paired with a **free online browser calculator**). Built for independent contractors, small-to-medium builders, subcontractors, and first-time estimators, it connects **quantity takeoff (QTO)**, **CSI MasterFormat / AIA Schedule of Values (SOV)**, **true Labor Burden & O&P margin controls**, and **Estimate-vs-Actual job cost tracking** in one continuous workbook—with **zero VBA macros**, **zero manual formula dragging**, and no \$500/month enterprise ERP subscription.
 
-> ### Start Building Smarter Bids Today
+> ### Explore & Test the Workflow
 >
-> - 📥 **Get the Complete 8-Tab Offline Excel Workbook (One-Time Purchase · Unlimited Jobs · 30-Day Money-Back Guarantee):**
->   [**See Full Features & Download on Theseus Workshop →**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
->   *Unlocked local `.xlsx` file with reusable Cost & Assembly Libraries, automatic Labor Burden & O&P margin checks, AIA/CSI division summaries, live job-cost variance tracking, and SmartSheet CSV export. 100% offline privacy, zero subscriptions.*
-> - 🌐 **Try the Bid Math Free First (60-Second Interactive Demo · No Signup):**
->   [**Launch the Free Browser Construction Estimator →**](https://hyvoid.github.io/aia-construction-cost-tracker-excel/)
->   *Test assemblies, labor burden, and O&P markups live in your browser before downloading.*
+> - 🌐 **Test the Estimating Logic Free in Your Browser (No Signup):**
+>   [**Launch the Free Interactive AIA Construction Estimator →**](https://hyvoid.github.io/aia-construction-cost-tracker-excel/)
+>   *Verify how assemblies, labor burden, and O&P markup-vs-margin math work live before downloading anything.*
+> - 📥 **Full 8-Tab Offline Excel Workbook (One-Time Purchase · 30-Day Money-Back Guarantee):**
+>   [**View Full Specifications & Get the Offline `.xlsx` Workbook on Theseus Workshop →**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
+>   *Complete unlocked local Excel file with reusable Cost & Assembly Libraries, client-ready AIA/CSI summaries, live Estimate-vs-Actual tracking, and SmartSheet CSV export. 100% offline privacy, actively maintained.*
 
 ---
 
-## Why Most Small Contractors Lose Money on Jobs They *Thought* Were Profitable
+## The Estimating Reality: 4 Industry Blind Spots That Quietly Drain Small Contractors
 
-If you have ever finished a busy project, looked at your bank account, and wondered *"Where did my 20% profit go?"*—it is rarely because your crew worked too slowly. Most estimating losses happen **before the contract is even signed**, caused by **four hidden blind spots** that ordinary contractor spreadsheets never warn you about:
+Most independent contractors and small construction teams do not lose money because of poor craftsmanship on site. Profit leaks usually happen **before a single nail is driven**—inside spreadsheets that look fine on the surface but violate four core rules of commercial construction accounting:
 
-### 1. The "Markup vs. Margin" Illusion (How a 20% Markup Quietly Costs You \$16,650)
-- **The Novice Blind Spot:** Many small contractors take their direct job costs, multiply by `1.20`, and assume they locked in a **20% profit margin**.
-- **The Industry Reality:** Markup is calculated on *cost*; Gross Margin is calculated on *selling price*:
+### 1. The "Markup vs. Gross Margin" Math Gap
+- **The Common Assumption:** Multiplying direct job costs by `1.20` (a 20% markup) locks in a 20% profit margin.
+- **The Industry Law:** Markup is calculated on *cost*, while Gross Margin is calculated on *contract price*:
   $$\text{Gross Margin} = \frac{\text{Markup}}{1 + \text{Markup}}$$
-  A **20% markup** only delivers a **16.67% gross margin**. On a **\$500,000** commercial build or remodel, mixing up those two numbers silently erases **\$16,650** of your expected profit cushion before Day 1 on site.
-- **How This Workbook Protects You:** Separates **Direct Hard Costs**, **Overhead**, **Contingency Reserve**, and **Target Profit**, showing your **Markup %** and **True Gross Margin %** side by side before you ever send the quote.
+  A **20% markup** only yields a **16.67% gross margin**. On a **\$500,000** project, confusing the two silently reduces your expected profit cushion by **\$16,650** before mobilization begins.
+- **How the System Handles It:** Direct Hard Costs, Overhead, Contingency Reserve, and Target Profit are isolated explicitly—displaying **Markup %** and **True Gross Margin %** side by side before a bid ever leaves your desk.
 
-### 2. Bidding Base Wages Instead of "Burdened Labor" (The Silent 8%–15% Bleed)
-- **The Novice Blind Spot:** Quoting what you pay a worker on their paycheck (say, **\$35/hr**) and lumping labor + material into one rough "per square foot" price.
-- **The Industry Reality:** By the time you factor in payroll taxes (FICA), workers' compensation, liability insurance, PTO, and non-billable setup time, that **\$35/hr** worker actually costs your business **\$46–\$52/hr**. Worse, blending labor and materials into one flat unit rate hides *which* cost is blowing up your bid.
-- **How This Workbook Protects You:** Breaks every single line item into four distinct cost buckets—**Labor, Material, Equipment, and Subcontract**—so inflated labor ratios jump off the screen immediately.
+### 2. Base Hourly Pay vs. Fully Burdened Labor
+- **The Common Assumption:** Estimating labor using base paycheck wages (e.g., **\$35/hr**) or blending labor and materials into one rough "per square foot" unit rate.
+- **The Industry Law:** Once payroll taxes (FICA), workers' compensation, general liability, PTO, and non-billable setup time are accounted for, a **\$35/hr** worker typically costs **\$46–\$52/hr** to put on site—a silent **8% to 15%** margin bleed. Worse, blended lump-sum unit prices hide *which* component is distorting your total.
+- **How the System Handles It:** Every takeoff line splits cleanly across four independent cost buckets—**Labor, Material, Equipment, and Subcontract**—exposing unbalanced labor ratios immediately.
 
-### 3. The "Bid-to-Job-Site Disconnect" (Winning the Bid, Then Flying Blind)
-- **The Novice Blind Spot:** Building a quote in one messy spreadsheet, saving it in a folder once the client signs, and tracking site receipts in a completely different file (or just checking the company bank balance).
-- **The Industry Reality:** When your estimating codes don't match your job-tracking codes, you have no early warning system. You won't realize framing or MEP is 25% over budget until the money is already spent and you can't recover it.
-- **How This Workbook Protects You:** Your approved bid automatically becomes your locked **Project Budget Baseline** inside the `Cost Tracking` tab. Log actual costs as invoices arrive and see **Dollar Variance (\$)**, **Variance (%)**, and **Remaining Budget** in real time.
+### 3. The "Bid-to-Job-Site Disconnect"
+- **The Common Assumption:** Building a quote to win the job, archiving that file once signed, and tracking receipts in a separate spreadsheet (or watching the company bank balance).
+- **The Industry Law:** Without a shared cost structure between your estimate and your field invoices, cost overruns stay invisible until a trade division (such as framing or MEP) is already 25% over budget—far too late to adjust crews or issue timely change orders.
+- **How the System Handles It:** Your signed bid converts directly into a locked **Project Budget Baseline** on the `Cost Tracking` tab, showing **Dollar Variance (\$)**, **Variance (%)**, and **Remaining Budget** as real invoices arrive.
 
-### 4. The "3-Line Quote" Credibility Trap (Getting Haggled Down on Price)
-- **The Novice Blind Spot:** Sending a simple one-page lump-sum quote because you think clients only care about the bottom-line price.
-- **The Industry Reality:** Commercial GCs, lenders, and cautious homeowners distrust vague lump-sum quotes—so they either assume you are guessing or squeeze you on price. Showing up with a clean, **CSI MasterFormat / AIA Schedule of Values (SOV)** breakdown signals professionalism, justifies your pricing, and gets progress billings approved faster.
-- **How This Workbook Protects You:** Automatically rolls your takeoff into a polished, division-level **`AIA Estimate Summary`** aligned with CSI MasterFormat and AIA G702/G703 billing standards—helping a lean team present like an established commercial contractor.
-
-> **The Takeaway:** You don't need a \$500/month ERP subscription or a 10-year senior estimator to run disciplined numbers. You just need one clean Excel structure that enforces industry math automatically.
+### 4. The Unstructured Quote Credibility Gap
+- **The Common Assumption:** Sending a brief 3-line lump-sum estimate because clients only look at the final number.
+- **The Industry Law:** General contractors, commercial owners, and lenders view unstructured lump-sum quotes as guesswork—which invites aggressive price haggling and slows down progress draw approvals. Presenting a clean **CSI MasterFormat / AIA Schedule of Values (SOV)** signals operational discipline and lets a small or solo contractor stand shoulder to shoulder with larger firms.
+- **How the System Handles It:** Automatically rolls takeoff entries into a structured **`AIA Estimate Summary`** aligned with CSI MasterFormat divisions and AIA G702/G703 billing logic.
 
 ---
 
-## Real-World Example: Catching a \$36,882 Estimating Error Before Sending the Bid
+## Why Knowing the Principles Isn't Enough: The Multi-Factor Execution Trap
 
-Here is how isolating cost buckets protects both your **win rate** and your **margin** in practice. Suppose you are bidding a **24,000 SF commercial warehouse expansion** using three pre-built assemblies from the `Assembly Library` (Slab Foundation: 24,000 SF · Structural Steel: 145 Tons · Exterior Masonry: 18,000 SF):
+Even after you understand markup math, labor burden, and SOV structure, **building and maintaining a reliable bid manually under a real deadline is still surprisingly fragile.**
 
-| Cost Component | Initial Estimate Output | What the Dashboard Immediately Flagged |
+Construction estimating looks like a single decision (*"What should I bid, and am I staying on budget?"*), yet executing it accurately requires keeping **six interlocking variables synchronized at the same time**:
+
+1. **Takeoff Measurements** (SF, LF, CY, EA) ↔ **Multi-Part Trade Assemblies** (material waste factors, crew productivity, equipment hours)
+2. **Central Unit Rates** (burdened wages, fluctuating material quotes) ↔ **Every Active Bid Line**
+3. **Hard Cost Buckets** (Labor / Material / Equipment / Subcontract) ↔ **CSI MasterFormat & AIA SOV Divisions**
+4. **Direct Costs** ↔ **Overhead, Contingency Reserve, Markup %, and True Gross Margin %**
+5. **Approved Estimate Codes** ↔ **Post-Award Field Invoices & Remaining Budget**
+6. **Clean Estimate Outputs** ↔ **External PM Imports** (SmartSheet, Procore, Buildertrend)
+
+In a homemade or ad-hoc spreadsheet, updating one wage rate or adding two takeoff rows frequently leaves downstream `SUM` ranges, overhead formulas, or tracking tabs quietly out of sync. **One overlooked cross-dependency can skew an entire tender without throwing a visible Excel error.**
+
+That is the exact problem this workbook is engineered to solve: **turning specialist estimating discipline into a structured, pre-wired Excel model** where the cross-checks happen automatically—so independent contractors and lean teams can focus on job-site judgment instead of debugging broken spreadsheets at midnight.
+
+---
+
+## How Structural Cost Visibility Works in Practice (24,000 SF Warehouse Example)
+
+Consider a real-world commercial bidding scenario: pricing a **24,000 SF warehouse expansion** using three standardized assemblies from `Assembly Library` (Slab Foundation: 24,000 SF · Structural Steel: 145 Tons · Exterior Masonry: 18,000 SF):
+
+| Cost Component | Initial Calculation Output | Diagnostic Signal Flagged by the Workbook |
 | :--- | ---: | :--- |
-| **Labor** | **\$462,500** | ⚠️ **~32% of total cost** (above the 28%–30% warehouse benchmark) |
-| **Material** | \$681,400 | Within expected vendor range |
+| **Labor** | **\$462,500** | ⚠️ **~32% of total bid** (above the 28%–30% historical warehouse benchmark) |
+| **Material** | \$681,400 | Consistent with current vendor quotes |
 | **Equipment** | \$103,800 | Normal rental allocation |
-| **Subcontract** | \$188,600 | Verified against sub quotes |
+| **Subcontract** | \$188,600 | Verified against sub bids |
 | **Direct Hard Cost** | **\$1,436,300** | — |
 | Overhead (10%) + Markup (8%) | \$270,024 | — |
-| **Total Bid Price** | **\$1,706,324** | Risk of losing bid due to padded labor assumption |
+| **Total Initial Bid** | **\$1,706,324** | Uncompetitive price caused by hidden labor assumption drift |
 
-- **In a normal spreadsheet:** You would only see `\$1,706,324`—and either lose the bid for being too high, or panic and randomly slash \$40,000 out of your profit to win it.
-- **In this workbook:** Because `AIA Estimate Summary` flagged Labor creeping above 32%, the estimator checked the concrete assembly in 2 minutes, spotted an outdated crew productivity rate, updated the central `Assembly Library`, and trimmed Labor down to **\$428,900**.
-- **Result:** Final bid sharpened to **\$1,669,442**—cutting **\$36,882** of accidental fat to win the job **without sacrificing a single dollar of target profit margin**.
+- **In an ordinary flat spreadsheet:** You only see the bottom line (`\$1,706,324`). If you sense the bid feels high, you have no choice but to guess—either losing the job or arbitrarily cutting \$35,000+ straight out of your own profit margin.
+- **With structured cost-bucket separation:** Because `AIA Estimate Summary` immediately highlighted Labor exceeding the 30% benchmark, the estimator inspected the concrete assembly in two minutes, spotted an outdated crew productivity assumption, and corrected it in `Assembly Library`.
+- **The Outcome:** Labor dropped to **\$428,900** and the final bid sharpened to **\$1,669,442**—removing **\$36,882** of accidental padding to strengthen win probability **while keeping every dollar of target margin intact**.
 
 ---
 
-## How It Works: From Blueprint Takeoff to Live Job Budget in 4 Simple Steps
+## Guided 4-Step Workflow: From Raw Takeoff to Live Job-Cost Baseline
 
-Built specifically for busy contractors and non-Excel experts. Every lookup, assembly expansion, and division rollup is pre-wired—**you never have to write or drag a single formula:**
+Designed for everyday practitioners—not Excel programmers. Input zones are separated cleanly from calculation logic, with **zero VBA macros** and **zero manual formula dragging**:
 
-### Step 1: Plug In Your Project Rules Once (`Project Setup`)
-Enter your project name, bid date, target **Overhead & Profit (O&P)** percentages, and **contingency reserve**. One edit updates every downstream summary automatically.
+### Step 1: Set Project Parameters Once (`Project Setup`)
+Define your project metadata, target **Overhead & Profit (O&P)** rates, and **contingency reserve**. Every downstream calculation and AIA rollup reads from this single control sheet.
 
-### Step 2: Paste Quantities & Pick Standardized Assemblies (`Estimate Input`)
-Paste raw takeoff numbers from **Bluebeam Revu, PlanSwift, STACK, or PDF plans** into the clean input area and assign your reusable **CSI MasterFormat cost codes** or multi-part trade assemblies (SF, LF, CY, Man-Hours, Lump Sum).
+### Step 2: Enter Takeoff Quantities & Assign Assemblies (`Estimate Input`)
+Paste raw quantities from **Bluebeam Revu, PlanSwift, STACK, or PDF plans** and tag standardized **CSI MasterFormat cost codes** or reusable assemblies (SF, LF, CY, Man-Hours, Lump Sum).
 
 <p align="center">
   <img width="1920" height="790" alt="AIA Construction Estimating Input and Assembly Mapping View" src="https://github.com/user-attachments/assets/b10f2cd2-94a9-44c5-8305-6ed197b23596" />
 </p>
 
-### Step 3: Check Margins & Export a Client-Ready AIA Bid (`Calculation Engine` & `AIA Estimate Summary`)
-Instantly review your **Hard Costs vs. Soft Costs**, **Labor/Material/Equipment/Sub mix**, true **Gross Margin %**, and client-ready **AIA / CSI division totals** before sending your proposal.
-- 👉 [**Test the Live Math Right Now in the Free Browser Calculator**](https://hyvoid.github.io/aia-construction-cost-tracker-excel/)
+### Step 3: Audit Cost Ratios & Review the AIA Summary (`Calculation Engine` & `AIA Estimate Summary`)
+Verify your **Hard Costs vs. Soft Costs**, **Labor/Material/Equipment/Subcontract mix**, true **Gross Margin %**, and division-level **CSI / AIA totals** before issuing your proposal.
+- 👉 [**Try this calculation flow live in the Free Browser Calculator**](https://hyvoid.github.io/aia-construction-cost-tracker-excel/)
 
-### Step 4: Turn Your Winning Bid Into Live Cost Control (`Cost Tracking` & `SmartSheet Export`)
-Win the job? Don't rebuild a budget sheet from scratch. Your signed estimate locks in automatically as your **Budget Baseline** on `Cost Tracking`. Enter actual field costs as bills roll in to spot overruns early—or export clean CSV tables via `SmartSheet Export` if you ever sync with SmartSheet, Procore, or Buildertrend.
+### Step 4: Transition Directly Into Post-Award Cost Tracking (`Cost Tracking` & `SmartSheet Export`)
+When the contract is awarded, there is no need to rebuild a separate budget sheet. Your approved estimate locks in as your **Budget Baseline** on `Cost Tracking`—log actual field expenses to monitor **Variance (\$ and %)** and **Remaining Budget**, or export structured CSV rows via `SmartSheet Export`.
 
 ---
 
-## Free Web Calculator vs. Full 8-Tab Offline Excel Workbook
+## Free Browser Calculator vs. Full 8-Tab Offline Excel Workbook
 
-Not sure if you need the full workbook yet? Here is the exact difference between the free browser sandbox and the complete local `.xlsx` system:
-
-| What You Get | Free Browser Calculator | **Full 8-Tab Offline Excel Workbook (One-Time Purchase)** |
+| Capability | Free Browser Calculator | **Full 8-Tab Offline Excel Workbook (One-Time Purchase)** |
 | :--- | :--- | :--- |
-| **Best For** | Quick 60-second test of bid & O&P math | Real residential & commercial bids + live post-award job cost tracking |
-| **Reusable `Cost Library` & `Assembly Library`** | Session demo only | **100% unlocked**—save your own local wage rates, material prices & trade assemblies permanently |
-| **Client- & Lender-Ready AIA / CSI Bid Sheet** | Preview summary | Polished **`AIA Estimate Summary`** aligned with CSI MasterFormat & AIA G702/G703 SOV |
-| **Live Estimate-vs-Actual Job Cost Tracking** | — | Full **`Cost Tracking`** variance engine linked directly to your winning bid baseline |
-| **PM / SmartSheet CSV Handover** | — | Clean, pre-mapped **`SmartSheet Export`** layer ready for instant upload |
-| **Data Privacy & Unlimited Reuse** | Browser session | **100% local offline `.xlsx`**—your vendor quotes, wage rates & margins stay strictly on your device |
-| **Pricing & Risk Protection** | Free demo | **Affordable one-time purchase** (zero monthly fees) · **30-day no-questions-asked refund guarantee** |
+| **Intended Role** | Quick online sandbox to test O&P math and assembly logic | Complete commercial/residential bidding & live post-award job cost tracking |
+| **Customizable `Cost Library` & `Assembly Library`** | Session demo only | **100% unlocked**—store and reuse your own regional wage rates, material prices & assemblies across unlimited jobs |
+| **Client- & Lender-Ready AIA / CSI Reporting** | Preview summary | Structured **`AIA Estimate Summary`** aligned with CSI MasterFormat & AIA G702/G703 SOV |
+| **Estimate-vs-Actual Cost Control** | — | Linked **`Cost Tracking`** baseline comparing approved bid vs. actual field spending |
+| **PM Tool Handover** | — | Dedicated **`SmartSheet Export`** tab formatted for clean CSV import |
+| **Privacy & Ownership** | Browser session | **100% local offline `.xlsx` file**—sensitive wage rates, vendor quotes & margins never leave your computer |
+| **Maintenance & Terms** | Free public tool | **One-time purchase** (no SaaS subscription) · **Actively maintained** · **30-day money-back guarantee** |
 
-> ### Ready to Price Faster, Look More Professional, and Protect Every Dollar of Margin?
->
-> **One prevented estimating mistake pays for this workbook 100x over.**
->
-> 👉 [**Get the Complete AIA Construction Estimating & Cost Tracking Workbook on Theseus Workshop →**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
-> *Instant `.xlsx` download · Works offline forever · Continuously maintained & bug-fixed · 30-day money-back guarantee*
+> **Want to review the full workbook contents, licensing details, and instant download options?**
+> 👉 [**View the Full AIA Construction Estimating & Cost Tracking Workbook on Theseus Workshop →**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
 
 <details>
-<summary>👀 <strong>Want to inspect all 8 sheet tabs before visiting the store? View Read-Only Google Sheets Preview</strong></summary>
+<summary>👀 <strong>Inspect All 8 Worksheet Tabs Before Downloading (Read-Only Google Sheets Structure Preview)</strong></summary>
 
 **[Open Read-Only Structure Preview in Google Sheets](https://docs.google.com/spreadsheets/d/1NyQQFaYIsO13M8Zu79sKa1q4UZItIslJ/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-*Note: This workbook is engineered with native Microsoft Excel formulas. Google Sheets' online viewer may display occasional `#NAME?` preview artifacts on certain Excel-native functions—these are viewer-only differences and do not appear when you open the downloaded `.xlsx` file in Microsoft Excel.*
+*Compatibility Note: This workbook uses native Microsoft Excel functions. Google Sheets' online previewer may show occasional `#NAME?` artifacts on Excel-specific formulas—these are preview-only differences and do not appear when opened locally in Microsoft Excel.*
 
 </details>
 
 ---
 
-## Manual Contractor Spreadsheets vs. This Automated AIA Workbook
+## Homemade Spreadsheets vs. This Structured AIA Workbook
 
-| Everyday Estimating & Job-Costing Headache | Typical Homemade / Free Excel Templates | **This 8-Tab AIA Estimating & Cost Tracking Workbook** |
+| Practical Estimating & Cost-Control Challenge | Typical Ad-Hoc / Free Templates | **This 8-Tab AIA Estimating & Cost Tracking Workbook** |
 | :--- | :--- | :--- |
-| **Starting a new bid under a tight deadline** | Duplicate an old project, delete rows manually, and pray you didn't break a `SUM` or `VLOOKUP` link. | **Reusable Cost & Assembly Libraries** let you assemble error-free, standardized bids in minutes. |
-| **Knowing if a price is actually profitable** | Labor, materials, and markups are jumbled together; hard to tell true gross margin. | **Automated Cost Breakdown Structure (CBS)** isolates Labor, Material, Equipment, Subcontracts, O&P, and True Margin %. |
-| **Tracking site costs after winning the bid** | Hours wasted re-typing your quote into a separate Schedule of Values (SOV) or budget tracker. | **Built-In Bid-to-Budget Continuity** turns your approved bid directly into your `Cost Tracking` baseline. |
-| **Presenting to clients, GCs, or banks** | Unstructured custom tabs that invite haggling and slow down draw approvals. | **Standardized CSI MasterFormat & AIA SOV Summaries** deliver immediate commercial credibility. |
-| **Handing estimating off to a junior staffer** | Pricing rules live inside the owner's head; every estimate looks different. | **Guided 8-Tab Workflow** lets junior estimators or office managers produce audit-ready bids fast. |
-| **Long-term reliability & support** | Random free spreadsheets from 2017 with broken links and zero support. | **Flagship Actively Maintained Product**—regularly refined and bug-fixed based on real contractor feedback. |
+| **Starting a new bid under time pressure** | Copy an old job file, delete rows manually, and risk silently breaking `SUM` or `VLOOKUP` ranges. | **Reusable Cost & Assembly Libraries** generate consistent, error-checked bids from one central rate table. |
+| **Checking cross-dependent cost factors** | Labor, materials, burden, and markups sit mixed together; difficult to spot hidden margin leaks. | **Automated Cost Breakdown Structure (CBS)** keeps Labor, Material, Equipment, Subcontracts, O&P, and True Margin % cleanly separated. |
+| **Moving from signed bid to site tracking** | Re-typing winning quotes into a separate budget sheet introduces transcription errors and broken codes. | **Built-In Bid-to-Budget Continuity** feeds approved bid totals straight into the `Cost Tracking` baseline. |
+| **Presenting to GCs, clients, or lenders** | Inconsistent custom tabs that slow down approvals and invite price pushback. | **Standardized CSI MasterFormat & AIA SOV Summaries** communicate clear, audit-ready numbers. |
+| **Delegating estimating to a small team** | Pricing logic lives only in the owner's head; bid quality varies by person. | **Guided 8-Tab Architecture** gives junior estimators or office managers a repeatable, mistake-resistant system. |
+| **Ongoing reliability** | Abandoned static templates with unfixed formula bugs. | **Actively Maintained Flagship Workbook**—continuously refined and bug-fixed from real-world contractor feedback. |
 
 ---
 
-## Who This Workbook Is Built For (and What It Isn't)
+## Who This Tool Is Designed For (and Clear Scope Boundaries)
 
-Designed for contractors and lean project teams who want **executive-grade commercial clarity in minutes—without paying for complex enterprise software they'll barely use**:
+Built for individuals and small-to-medium teams who need **specialist-level analytical structure in an everyday, low-cost Excel workflow**:
 
-- **Small & Growing General Contractors (GCs):** Standardize commercial and residential bids, level sub quotes, and hand clients clean AIA-style proposals without paying \$500+/month for Procore or Buildertrend.
-- **First-Time & Junior Estimators:** Hit tight RFP deadlines with confidence using pre-wired CSI MasterFormat assemblies and built-in margin guardrails.
-- **Specialty Subcontractors (Concrete, Framing, MEP, Drywall, Roofing):** Turn blueprint SF/LF/CY takeoffs into crew hours, material waste, burdened labor, and profitable quotes fast.
-- **Custom Home Builders & Residential Remodelers:** Adjust finish allowances, square footage, and O&P markups live during homeowner budget meetings.
-- **Project Managers & Quantity Surveyors (QS):** Enforce repeatable CSI/AIA standards and monitor Estimate-vs-Actual variances across active builds.
+- **Independent Contractors & Small General Contractors (GCs):** Standardize bids, level subcontractor quotes, and issue clean AIA-style proposals without paying \$500+/month for complex cloud ERPs.
+- **First-Time & Junior Estimators:** Navigate multi-factor bidding confidently with built-in CSI MasterFormat assemblies and automated margin validation.
+- **Specialty Subcontractors (Concrete, Framing, MEP, Drywall, Roofing):** Convert blueprint SF/LF/CY takeoffs into crew hours, material yields, burdened labor, and defensible quotes.
+- **Custom Home Builders & Residential Remodelers:** Adjust finish allowances, scope quantities, and O&P markups cleanly during client budget reviews.
+- **Project Managers & Quantity Surveyors (QS):** Maintain consistent CSI/AIA coding from tender through Estimate-vs-Actual field tracking.
 
-### High-Frequency Trade Workflows
-1. **Residential Custom Homes & Remodels:** Instant Schedule of Values (SOV) updates during client scope and allowance reviews.
-2. **MEP Estimating (Mechanical, Electrical, Plumbing, HVAC):** Multi-part assemblies linking conduit/piping lengths, fixture counts, crew hours, and rigging equipment.
-3. **Concrete Flatwork, Foundations & Civil:** Clean separation of equipment rentals, ready-mix yields, rebar tonnage, and prevailing-wage labor burden.
-4. **Commercial Tenant Improvement (TI) & Renovations:** Isolate demolition labor, disposal fees, night-work premiums, and dedicated contingency reserves.
+### Common Trade Applications
+1. **Residential Custom Homes & Remodels:** Structured Schedule of Values (SOV) updates during client allowance and scope revisions.
+2. **MEP Estimating (Mechanical, Electrical, Plumbing, HVAC):** Multi-component assemblies linking conduit/piping runs, fixture counts, crew hours, and rigging equipment.
+3. **Concrete Flatwork, Foundations & Civil:** Clean separation of equipment rentals, ready-mix yields, rebar tonnage, and burdened labor rates.
+4. **Commercial Tenant Improvement (TI) & Renovations:** Clear isolation of demolition labor, disposal fees, off-hours premiums, and contingency reserves.
 
-> **Honest Scope Note:** This workbook is a high-speed, zero-maintenance **financial estimating and job-cost tracking engine** in Excel. It is **not** a multi-user cloud ERP, full double-entry accounting ledger (like QuickBooks), or 3D BIM/CAD drawing viewer.
-
----
-
-## Quick FAQ
-
-- **I'm not an Excel expert—will I accidentally break the formulas?**
-  **No.** Input zones are clearly separated from calculation sheets, with zero VBA macros to unblock and zero manual formula dragging. Paste your quantities and rates into the clean input areas, and your AIA summary and variance sheets update automatically.
-- **Why buy a one-time Excel workbook instead of using a free template or monthly SaaS?**
-  Most free templates are bare-bones calculators that mix up markup/margin, break when you add rows, and stop at the bid stage. Meanwhile, cloud estimating platforms charge \$300–\$600/month *every single month* for features a small contractor rarely touches. This workbook gives you the **core 80/20 commercial workflow** for a small one-time cost—with lifetime offline reuse and active bug-fix maintenance.
-- **Can I customize the Cost Codes for CSI MasterFormat or my own trade list?**
-  **Yes.** Both `Cost Library` and `Assembly Library` are 100% unlocked. Use standard 16-division or 50-division CSI MasterFormat codes, AIA G702/G703 SOV categories, or your own internal trade list.
-- **Which spreadsheet software is supported?**
-  Works smoothly on **Microsoft 365, Excel 2021, Excel 2024, and modern WPS Office** (Windows & Mac).
-- **What if it doesn't fit my workflow after I download it?**
-  You are covered by a **30-day no-questions-asked money-back guarantee** on Theseus Workshop—zero risk to try it on your next real bid.
+> **Clear Scope Note:** This workbook is a focused, offline **construction estimating and job-cost tracking engine** built in Excel. It is intentionally **not** a multi-user cloud ERP, double-entry accounting ledger (such as QuickBooks), or 3D BIM/CAD drawing viewer.
 
 ---
 
-## Explore the Full Theseus Workshop Commercial Suite (Plus a Free Offline Sample)
+## Frequently Asked Questions
 
-**Theseus Workshop** builds lightweight, affordable, locally stored Excel decision toolkits for contractors, estimators, and small-to-medium businesses who want **fast commercial clarity without software bloat**.
+- **Do I need advanced Excel skills to use this without breaking formulas?**
+  **No.** Input zones are clearly separated from the calculation engine, with zero VBA macros to unblock and zero manual formula dragging. Enter your quantities, unit rates, and project parameters, and the downstream AIA summary and variance sheets recalculate automatically.
+- **Why use a structured offline Excel workbook instead of a free template or monthly SaaS?**
+  Most free templates stop at simple addition—they don't separate labor burden, don't check markup against true margin, and disconnect from post-award cost tracking. Conversely, enterprise cloud platforms charge \$300–\$600/month for complex modules that small teams rarely need. This workbook packages the **essential commercial estimating logic** into an affordable, actively maintained one-time `.xlsx` file you own permanently.
+- **Can I adapt the Cost Codes for CSI MasterFormat or my own trade categories?**
+  **Yes.** Both `Cost Library` and `Assembly Library` are completely unlocked. Use standard 16-division or 50-division CSI MasterFormat codes, AIA G702/G703 SOV categories, or your own internal trade list.
+- **Which spreadsheet versions are supported?**
+  Runs natively on **Microsoft 365, Excel 2021, Excel 2024, and modern WPS Office** (Windows & Mac).
+- **What if the workflow doesn't fit my projects?**
+  Every purchase on Theseus Workshop includes a **30-day no-questions-asked money-back guarantee**, giving you room to test it on a real estimate without risk.
 
-Want to experience our plug-and-play Excel build quality offline for **\$0** first, or need a companion tool for another stage of your project workflow? Explore our full construction toolkit suite:
+---
 
-| Commercial Decision Stage | Toolkit in the Theseus Workshop Suite | Best Used When You Need To... |
+## About Theseus Workshop — Turning Specialist Industry Knowledge Into Everyday Excel Tools
+
+**Theseus Workshop** was created with a straightforward goal: **making expert-level commercial and operational logic accessible to small businesses, independent operators, and everyday practitioners**—without forcing them to pay for bloated enterprise software or spend weeks building fragile models from scratch.
+
+Across **construction, supply chain, cash flow management, lean manufacturing, and compliance**, we build focused, actively maintained, offline Excel decision toolkits designed to solve high-stakes, multi-factor decisions cleanly and affordably.
+
+### Construction Commercial Workflow Suite (Including a Free Offline Sample)
+
+If you want to inspect our offline Excel craftsmanship for **\$0** first—or need companion tools for adjacent stages of your construction workflow—explore how this workbook fits into our broader construction suite:
+
+| Decision Stage | Toolkit in the Theseus Workshop Suite | Best Used When You Need To... |
 | :--- | :--- | :--- |
-| **Bid-to-Budget Continuity (AIA / CSI)** | **This Workbook: AIA Estimating & Job Cost Tracker** (*One-Time Purchase*) | Build fast **CSI MasterFormat / AIA SOV bids** with true Labor Burden & O&P clarity, then track **Estimate vs. Actual job cost variances** in the same file |
-| **Month-End Profit & Accruals Audit** | 🎁 [Monthly Construction CVR & Accruals Template](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_aia_readme_crosslink) (**Free · \$0+ PWYW**) | *New to Theseus Workshop?* Test our offline Excel quality free—reconcile booked profit against unbilled site accruals, variation risk, and EAC at month-end |
+| **Bid-to-Budget Continuity (AIA / CSI)** | **This Workbook: AIA Estimating & Job Cost Tracker** (*One-Time Purchase*) | Build **CSI MasterFormat / AIA SOV bids** with true Labor Burden & O&P checks, then track **Estimate vs. Actual job costs** in the same file |
+| **Month-End Profit & Accruals Audit** | 🎁 [Monthly Construction CVR & Accruals Template](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_aia_readme_crosslink) (**Free · \$0+ PWYW**) | *Want to test an offline file for \$0 first?* Reconcile booked profit against unbilled site accruals, variation risk, and EAC at month-end |
 | **Drawing-Level Concrete & Rebar Takeoff** | [Foundation QTO, Rebar BBS & BOQ Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit) (*One-Time Purchase*) | Measure footings, piles, slabs & beams directly into concrete ($m^3$), formwork ($m^2$), automated Rebar BBS & $kg/m^3$ checks |
 | **Large Multi-Trade Tender & BOQ Library** | [Construction Estimating & BOQ Workbench](https://github.com/HyVoid/construction-estimating) (*One-Time Purchase*) | Normalize large external client BOQs across 12 tabs with historical bid archiving and Procore WBS budget exports |
 | **Full-Lifecycle Cash Flow & Billing** | [Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel) (*One-Time Purchase*) | Manage weekly change orders, progress billings, retainage holdbacks, subcontractor payables, and rolling cash runway |
 
 - 📥 [**Get This Complete AIA Construction Estimating & Cost Tracking Workbook**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
-- 🧰 [**Browse the Full Theseus Workshop Toolkit Library (`theseusworkshop.com`)**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20section&utm_content=aia-construction-cost-tracker)
+- 🧰 [**Explore All Business Decision Toolkits (Construction · Supply Chain · Cash Flow · Lean · Compliance) on `theseusworkshop.com`**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20section&utm_content=aia-construction-cost-tracker)
 
 ---
 
@@ -363,7 +378,7 @@ Explore more lightweight, plug-and-play Excel decision toolkits from **[Theseus 
 
 ## Active Maintenance, Questions & Product Updates
 
-This is a flagship **Theseus Workshop** workbook—actively maintained and refined based on real contractor and estimator feedback. Use the channels below so we can resolve bugs fast and prioritize the workflows you need most:
+This is a flagship **Theseus Workshop** workbook—continuously maintained and refined based on real-world feedback from contractors, estimators, and small-business operators. Use the channels below so we can fix bugs quickly and prioritize the workflows that matter most:
 
 - **Questions & workflow fit:** [Ask about quantity takeoff, cost assemblies, AIA-style bid summaries, Schedule of Values, or budget tracking](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
 - **Ideas & improvements:** [Suggest missing cost-control workflows, validation rules, reports, or construction cost structures](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
@@ -374,6 +389,4 @@ When reporting a mismatch, identify the affected worksheet, cost code, input typ
 
 ## License
 
-This project is licensed under the **Apache License 2.0**.
-
-See the **[LICENSE](LICENSE)** file included in this repository for full license terms.
+The open-source web calculator source code and documentation in this repository are licensed under the **Apache License 2.0** (see the **[LICENSE](LICENSE)** file for full terms). The offline 8-tab Microsoft Excel (`.xlsx`) workbook is a separate commercial product provided under Theseus Workshop's commercial license upon purchase.
