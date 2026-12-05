@@ -100,9 +100,6 @@ Define your project metadata, target **Overhead & Profit (O&P)** rates, and **co
 ### Step 2: Enter Takeoff Quantities & Assign Assemblies (`Estimate Input`)
 Paste raw quantities from **Bluebeam Revu, PlanSwift, STACK, or PDF plans** and tag standardized **CSI MasterFormat cost codes** or reusable assemblies (SF, LF, CY, Man-Hours, Lump Sum).
 
-<p align="center">
-  <img width="1920" height="790" alt="AIA Construction Estimating Input and Assembly Mapping View" src="https://github.com/user-attachments/assets/b10f2cd2-94a9-44c5-8305-6ed197b23596" />
-</p>
 
 ### Step 3: Audit Cost Ratios & Review the AIA Summary (`Calculation Engine` & `AIA Estimate Summary`)
 Verify your **Hard Costs vs. Soft Costs**, **Labor/Material/Equipment/Subcontract mix**, true **Gross Margin %**, and division-level **CSI / AIA totals** before issuing your proposal.
